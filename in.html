@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НАВАТ Этно-чайканасы — Чыныгы Чыгыш Меймандостугу</title>
+    
+    <!-- Ариптерди жүктөө (Шрифттер) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/st.css">
+</head>
+<body>
+
+    <!-- Абсолюттук кооз узор фону -->
+    <div class="ethnic-pattern"></div>
+
+    <!-- Башкы Меню (Шапка) -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-block">
+                <span class="logo-title">НАВАТ</span>
+                <span class="logo-subtitle">этно-чайканасы</span>
+            </a>
+
+            <!-- Десктоп үчүн багыттоо шилтемелери -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#about" class="nav-link">Мурасыбыз</a></li>
+                    <li><a href="#menu" class="nav-link">Даамдуу меню</a></li>
+                    <li><a href="#booking" class="nav-link">Алдын ала ээлөө</a></li>
+                    <li><a href="#interior" class="nav-link">Интерьер</a></li>
+                    <li><a href="#contacts" class="nav-link">Байланыштар</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <a href="#booking" class="btn-header-booking">Стол ээлөө</a>
+            </div>
+
+            <button class="mobile-toggle" onclick="toggleMobileMenu()">Меню</button>
+        </div>
+
+        <!-- Мобилдик телефондор үчүн ачылуучу меню -->
+        <div class="mobile-nav" id="mobileMenu">
+            <a href="#about" class="mobile-nav-link" onclick="toggleMobileMenu()">Мурасыбыз</a>
+            <a href="#menu" class="mobile-nav-link" onclick="toggleMobileMenu()">Даамдуу меню</a>
+            <a href="#booking" class="mobile-nav-link" onclick="toggleMobileMenu()">Алдын ала ээлөө</a>
+            <a href="#interior" class="mobile-nav-link" onclick="toggleMobileMenu()">Интерьер</a>
+            <a href="#contacts" class="mobile-nav-link" onclick="toggleMobileMenu()">Байланыштар</a>
+            <a href="#booking" class="mobile-nav-link" onclick="toggleMobileMenu()" style="color: var(--accent-gold-light); font-weight: bold;">Стол ээлөө</a>
+        </div>
+    </header>
+
+    <!-- Негизги беттеги көрүнүш (Hero Section) -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <p class="hero-tagline">Улуу Жибек Жолунун улуу кулинардык даамдары</p>
+            <h1 class="hero-title">Чайхана <span>НАВАТ</span></h1>
+            <p class="hero-desc">
+                Чыныгы кыргыз меймандостугунун дүйнөсүнө кош келиңиз. Колго токулган кийиздер, табигый жыгачтан жасалган жасалгалар жана ата-бабалардан калган өзгөчө жашыруун рецепттер менен даярдалган улуттук тамактар сизди күтөт.
+            </p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">Менюну көрүү</a>
+                <a href="#booking" class="btn-secondary">Үстөл ээлөө</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Биз жөнүндө бөлүм (About) -->
+    <section id="about" class="section">
+        <div class="section-title-wrapper">
+            <p class="section-subtitle">Кылымдар карыткан салттар</p>
+            <h2 class="section-title">Биздин Мурас жана Тарых</h2>
+            <div class="ornament-divider"></div>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    «Нават» этно-чайканасы — бул жөн гана тамак-аш ичүүчү жай эмес, бул көчмөн элдин маданиятын, салтын жана улуу тарыхын чагылдырган өзгөчө ордо. Биздин ар бир филиалдын дизайнына ата-бабаларыбыздын кооз боз үйүнүн элементтери, уникалдуу оймо-чиймелүү корпелер жана колго жасалган кийиздер киргизилген.
+                </p>
+                <p>
+                    Биздин шеф-ашпозчуларыбыз муундан-муунга өтүп келген сырдуу рецепттердин негизинде иш алып барышат. Тамактын даамдуу гана эмес, пайдалуу болушуна да өзгөчө көңүл бурабыз. Жаңы союлган таза эттер жана табигый татымалдар гана тамак даярдоого тандалат.
+                </p>
+                
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-title">Тандыр Нан</div>
+                        <div class="feature-desc">Көмүр кошулуп, чоподон жасалган тандырда жаңы жабылган ысык нандар.</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-title">Адал Эт</div>
+                        <div class="feature-desc">Атайын тандалган, экологиялык таза шартта өскөн малдын адал эттөрү.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Нават Чайкана Интерьери" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Тамак-аш менюсу (Menu Section) -->
+    <section id="menu" class="section menu-bg">
+        <div class="section-title-wrapper">
+            <p class="section-subtitle">Улуттук жана чыгыш ашканасы</p>
+            <h2 class="section-title">Атайын Сый Тамактар Менюсу</h2>
+            <div class="ornament-divider" style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='24' viewBox='0 0 100 24' fill='none'%3E%3Cpath d='M10 12C10 16 15 22 20 22C25 22 25 18 30 18C35 18 35 22 40 22C45 22 50 16 50 12C50 8 45 2 40 2C35 2 35 6 30 6C25 6 25 2 20 2C15 2 10 8 10 12Z' stroke='%23f59e0b' stroke-width='1.5'/%3E%3Cpath d='M90 12C90 16 85 22 80 22C75 22 75 18 70 18C65 18 65 22 60 22C55 22 50 16 50 12C50 8 55 2 60 2C65 2 65 6 70 6C75 6 75 2 80 2C85 2 90 8 90 12Z' stroke='%23f59e0b' stroke-width='1.5'/%3E%3C/svg%3E&quot;);"></div>
+        </div>
+
+        <!-- Багыттоо фильтрлери -->
+        <div class="menu-tabs">
+            <button class="tab-btn active" onclick="filterMenu('all', this)">Баары</button>
+            <button class="tab-btn" onclick="filterMenu('hot', this)">Ысык тамактар</button>
+            <button class="tab-btn" onclick="filterMenu('dough', this)">Камыр тамактар</button>
+            <button class="tab-btn" onclick="filterMenu('kebab', this)">Шишкебектер</button>
+            <button class="tab-btn" onclick="filterMenu('tea', this)">Чай жана таттуулар</button>
+        </div>
+
+        <!-- Продукт Сеткасы (12 даана тамак так баалары менен) -->
+        <div class="products-grid" id="menuGrid">
+            
+            <!-- 1. Майрамдык плов -->
+            <div class="product-card" data-category="hot">
+                <div class="product-img-wrapper">
+                    <img src="./image/plov1.jpg" alt="Майрамдык плов" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Майрамдык Плов</h3>
+                    <p class="product-desc">Тандалган лазер күрүчүнөн, жумшак козунун этинен, сары сабизден, өзгөчө мейиз жана ноот менен демделген салттуу чыгыш плову.</p>
+                    <div class="product-footer">
+                        <span class="product-price">490 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Майрамдык Плов')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Жилик Бешбармак -->
+            <div class="product-card" data-category="dough">
+                <div class="product-img-wrapper">
+                    <img src="./image/5barmak2.webp" alt="Жилик Бешбармак" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Жилик Бешбармак</h3>
+                    <p class="product-desc">Чүй өрөөнүнүн салты менен сууга бышырылган козунун эти, жука жайылган кесме камыр жана пияздуу ысык сорпосу (чыгы) менен.</p>
+                    <div class="product-footer">
+                        <span class="product-price">580 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Жилик Бешбармак')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Казан Куурдак -->
+            <div class="product-card" data-category="hot">
+                <div class="product-img-wrapper">
+                    <img src="./image/kazan_kuurdak3.jpg" alt="Казан Куурдак" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Казан Куурдак</h3>
+                    <p class="product-desc">Козунун же жаш торпоктун эң жумшак жеринен казанда пияз, куйрук май жана атайын сырдуу татымалдар менен куурулган сый тамак.</p>
+                    <div class="product-footer">
+                        <span class="product-price">520 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Казан Куурдак')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Кол Лагман -->
+            <div class="product-card" data-category="dough">
+                <div class="product-img-wrapper">
+                    <img src="./image/kol_lagman4.jpg" alt="Кол Лагман" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Кол Лагман</h3>
+                    <p class="product-desc">Колдон чоюлган созулма камыр, куурулган уй эти, таттуу жашылчалар, сельдерей, жашыл пияз жана жыпар жыттуу соус аралашмасы.</p>
+                    <div class="product-footer">
+                        <span class="product-price">380 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Кол Лагман')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Тууралган эт менен Манты -->
+            <div class="product-card" data-category="dough">
+                <div class="product-img-wrapper">
+                    <img src="./image/manty5.webp" alt="Тууралган эт менен Манты" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Тууралган эт менен Манты</h3>
+                    <p class="product-desc">Жука жайылган камырдын ичине козунун бычак менен тууралган ширелүү эти, табигый куйрук май жана пияз салынып, бууда бышкан тамак.</p>
+                    <div class="product-footer">
+                        <span class="product-price">360 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Тууралган эт менен Манты')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Сары май чучук менен Казы -->
+            <div class="product-card" data-category="hot">
+                <div class="product-img-wrapper">
+                    <img src="./image/kazy6.webp" alt="Сары май чучук менен Казы" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Сары май чучук менен Казы</h3>
+                    <p class="product-desc">Жылкынын атайын казысынан жана табигый ичегисине салынган чучугунан даярдалган улуттук назик деликатес табак.</p>
+                    <div class="product-footer">
+                        <span class="product-price">650 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Сары май чучук менен Казы')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Асыл Шорпо -->
+            <div class="product-card" data-category="hot">
+                <div class="product-img-wrapper">
+                    <img src="./image/shorpo7.jpeg" alt="Асыл Шорпо" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Асыл Шорпо</h3>
+                    <p class="product-desc">Козунун кабыргасынан жай кайнатылып бышкан, бүтүн картошка, жаңы сабиз жана таза чөптөр кошулган тунук жана аш болумдуу шорпо.</p>
+                    <div class="product-footer">
+                        <span class="product-price">340 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Асыл Шорпо')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Эненин Чүчпарасы -->
+            <div class="product-card" data-category="dough">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" alt="Эненин Чүчпарасы" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Эненин Чүчпарасы</h3>
+                    <p class="product-desc">Абдан майда жана кылдаттык менен бүгүлгөн, ичинде уй этинин фаршы бар, даамдуу тунук сорпого кошуп берилүүчү чүчпара.</p>
+                    <div class="product-footer">
+                        <span class="product-price">320 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Эненин Чүчпарасы')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. Козу этинен Шишкебек -->
+            <div class="product-card" data-category="kebab">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80" alt="Козу этинен Шишкебек" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Козу этинен Шишкебек</h3>
+                    <p class="product-desc">Татымалдар менен маринаддалган козунун эң жумшак этинен тизилип, саксаул көмүрүнүн табына бышкан жыпар жыттуу шишкебек.</p>
+                    <div class="product-footer">
+                        <span class="product-price">420 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Козу этинен Шишкебек')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. Уй этинен Люля-Кебаб -->
+            <div class="product-card" data-category="kebab">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Уй этинен Люля-Кебаб" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Уй этинен Люля-Кебаб</h3>
+                    <p class="product-desc">Уйдун фаршталып даярдалган ширелүү эти, атайын чыгыш специялары менен көмүр чогунда күйбөй бышырылган назик кебаб.</p>
+                    <div class="product-footer">
+                        <span class="product-price">390 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Уй этинен Люля-Кебаб')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. Нават Боорсок Сети -->
+            <div class="product-card" data-category="tea">
+                <div class="product-img-wrapper">
+                    <img src="./image/boorcok.avif" alt="Нават Боорсок Сети" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Нават Боорсок Сети</h3>
+                    <p class="product-desc">Табакта жаңы бышкан ысык боорсоктор, табигый тоонун каймагы, бал, өрүк, мейиз жана жаңгактар кошулган чоң таттуулар топтому.</p>
+                    <div class="product-footer">
+                        <span class="product-price">290 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Нават Боорсок Сети')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. Фирменный Ташкент чайы -->
+            <div class="product-card" data-category="tea">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&w=600&q=80" alt="Фирменный Ташкент чайы" class="product-img">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Фирменный Ташкент чайы</h3>
+                    <p class="product-desc">Кара жана көк чайдын тандалган жалбырактары, жаңы лимон шакекчелери, жалбыз жана натуралдык нават канты кошулуп демделген чай.</p>
+                    <div class="product-footer">
+                        <span class="product-price">180 сом</span>
+                        <button class="btn-order-quick" onclick="quickBook('Фирменный Ташкент чайы')">Ээлөө</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Үстөлдү алдын ала ээлөө бөлүмү (Booking Section) -->
+    <section id="booking" class="section">
+        <div class="section-title-wrapper">
+            <p class="section-subtitle">Орундар чектелүү</p>
+            <h2 class="section-title">Үстөлдү Алдын Ала Ээлөө</h2>
+            <div class="ornament-divider"></div>
+        </div>
+
+        <div class="booking-card">
+            <form class="booking-form" onsubmit="handleBooking(event)">
+                <!-- Аты -->
+                <div class="form-group">
+                    <label class="form-label">Сиздин атыңыз</label>
+                    <input type="text" id="bookingName" class="form-input" placeholder="Атыңызды жазыңыз" required>
+                </div>
+
+                <!-- Телефон номери -->
+                <div class="form-group">
+                    <label class="form-label">Телефон номериңиз</label>
+                    <input type="tel" id="bookingPhone" class="form-input" placeholder="+996 (555) 00-11-22" required>
+                </div>
+
+                <!-- Күнү -->
+                <div class="form-group">
+                    <label class="form-label">Келе турган күнүңүз</label>
+                    <input type="date" id="bookingDate" class="form-input" required>
+                </div>
+
+                <!-- Убактысы -->
+                <div class="form-group">
+                    <label class="form-label">Саат канчада</label>
+                    <select id="bookingTime" class="form-select" required>
+                        <option value="12:00">12:00 (Түшкү тамак)</option>
+                        <option value="14:00">14:00</option>
+                        <option value="16:00">16:00</option>
+                        <option value="18:00">18:00</option>
+                        <option value="19:30" selected>19:30 (Кечки шоу-программа)</option>
+                        <option value="21:00">21:00</option>
+                        <option value="23:00">23:00</option>
+                    </select>
+                </div>
+
+                <!-- Коноктордун саны -->
+                <div class="form-group">
+                    <label class="form-label">Коноктордун саны</label>
+                    <select id="bookingGuests" class="form-select" required>
+                        <option value="1-2 киши">1-2 киши</option>
+                        <option value="3-4 киши" selected>3-4 киши</option>
+                        <option value="5-6 киши">5-6 киши</option>
+                        <option value="7-10 киши">7-10 киши (Кабина)</option>
+                        <option value="10+ киши">10 кишиден ашык (Шерине / Салтанат)</option>
+                    </select>
+                </div>
+
+                <!-- Орундун зонасы -->
+                <div class="form-group">
+                    <label class="form-label">Кайсы зонада отурасыз</label>
+                    <select id="bookingZone" class="form-select" required>
+                        <option value="Жалпы Чыгыш Залы" selected>Жалпы Чыгыш Залы</option>
+                        <option value="Топчан (Терезе жанында)">Топчан (Терезе жанында)</option>
+                        <option value="Жабык VIP-Кабина">Жабык VIP-Кабина</option>
+                        <option value="Жайкы Терраса">Жайкы Терраса</option>
+                    </select>
+                </div>
+
+                <!-- Особые пожелания -->
+                <div class="form-group form-full-width">
+                    <label class="form-label">Өзгөчө каалоолоруңуз (мисалы, барарыңызга даярдалуучу тамак-аш)</label>
+                    <textarea id="bookingWishes" class="form-textarea" rows="3" placeholder="Сунуш же каалооңузду ушул жерге жазсаңыз болот..."></textarea>
+                </div>
+
+                <!-- Жөнөтүү баскычы -->
+                <div class="form-full-width">
+                    <button type="submit" class="btn-submit">Резервди Ырастоо</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Интерьер Галереясы (Interior Section) -->
+    <section id="interior" class="section interior-bg">
+        <div class="section-title-wrapper">
+            <p class="section-subtitle">Жайлуу атмосфера</p>
+            <h2 class="section-title">Нават Чайканасынын Интерьери</h2>
+            <div class="ornament-divider"></div>
+        </div>
+
+        <div class="interior-grid">
+            <!-- 1-сүрөт -->
+            <div class="gallery-item">
+                <img src="./image/navat.jpg" alt="Жалпы Чыгыш Залы" class="gallery-img">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-title">Жалпы Залы</h4>
+                    <p class="gallery-subtitle">Мягкие корпешки жана жарык мейкиндик</p>
+                </div>
+            </div>
+
+            <!-- 2-сүрөт -->
+            <div class="gallery-item">
+                <img src="./image/xan_saray.jpg" alt="VIP бөлмөлөр" class="gallery-img">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-title">Улуттук Хан Сарай</h4>
+                    <p class="gallery-subtitle">Приваттуу жолугушуулар жана үй-бүлөлүк кечелер</p>
+                </div>
+            </div>
+
+            <!-- 3-сүрөт -->
+            <div class="gallery-item">
+                <img src="./image/n.jpg" alt="Жайкы терраса" class="gallery-img">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-title">Жайкы Терраса</h4>
+                    <p class="gallery-subtitle">Салкын кечки шамал жана улуттук музыка</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Төмөнкү Байланыш блогу жана Футер -->
+    <footer id="contacts" class="main-footer">
+        <div class="footer-grid">
+            
+            <!-- 1. Нават жөнүндө -->
+            <div class="footer-col">
+                <div class="footer-brand">НАВАТ</div>
+                <p class="footer-text">
+                    Муундан муунга өтүп келген улуттук ашкананын салттуу рецепттерин жана маданий баалуулуктарыбызды заманбап заада сактаган этно-чайканалар тармагы.
+                </p>
+            </div>
+
+            <!-- 2. Иштөө убактысы -->
+            <div class="footer-col">
+                <h4 class="footer-title">Иштөө убактысы</h4>
+                <ul class="footer-list">
+                    <li>Дүйшөмбү — Жума: <span>11:00 – 01:00</span></li>
+                    <li>Ишемби — Жекшемби: <span>11:00 – 03:00</span></li>
+                    <li style="color: var(--accent-gold-light); margin-top: 6px;">Ар күнү саат 19:30да улуттук аспаптардын коштоосунда жандуу музыка.</li>
+                </ul>
+            </div>
+
+            <!-- 3. Байланыштар -->
+            <div class="footer-col">
+                <h4 class="footer-title">Байланыштар</h4>
+                <ul class="footer-list">
+                    <li>Үстөл ээлөө: <span>+996 755 766 593</span></li>
+                    <li>Тамак-аш жеткирүү: <span>+996 755 766 593</span></li>
+                    <li>Электрондук дарек: <span>info@navat-chaihona.kg</span></li>
+                </ul>
+            </div>
+
+            <!-- 4. Филиалдар -->
+            <div class="footer-col">
+                <h4 class="footer-title">Биздин Даректер</h4>
+                <ul class="footer-list">
+                    <li>Бишкек ш., Ибраимов көчөсү, 115</li>
+                    <li>Бишкек ш., Чүй пр. 114 / Тоголок Молдо</li>
+                    <li>Ош ш., Ленин көчөсү, 312</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 «НАВАТ» этно-чайканасы. Бардык укуктар корголгон. Сиз үчүн сүйүү менен жасалган.</p>
+        </div>
+    </footer>
+
+    <!-- Кастомдук ийгиликтүү брондоо модалдык терезеси -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-card">
+            <div class="modal-badge">🎉</div>
+            <h3 class="modal-title">Ийгиликтүү Кабыл Алынды!</h3>
+            <div class="ornament-divider" style="width: 140px;"></div>
+            <p class="modal-desc" id="modalText">
+                Урматтуу конок, сиздин билдирүүңүз кабыл алынды. Тез арада байланышка чыгабыз.
+            </p>
+            <button class="btn-modal-close" onclick="closeModal()">Сонун, рахмат!</button>
+        </div>
+    </div>
+</body>
+<script src="sc.js"></script>
+</html>
